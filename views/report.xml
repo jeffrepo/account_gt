@@ -1,49 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
-  <report
-     id="action_libro_compras"
-     string="Libro de compras"
-     model="account_gt.libro_compras.wizard"
-     report_type="qweb-pdf"
-     file="account_gt.reporte_libro_compras"
-     name="account_gt.reporte_libro_compras"
-     />
+    <record id="action_libro_compras" model="ir.actions.report">
+        <field name="name">Libro de compras</field>
+        <field name="model">account_gt.libro_compras.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">account_gt.reporte_libro_compras</field>
+        <field name="report_file">account_gt.reporte_libro_compras</field>
+        <field name="binding_model_id" ref="model_account_gt_libro_compras_wizard"/>
+    </record>
 
-   <report
-     id="action_libro_diario"
-     model="account_gt.libro_diario.wizard"
-     string="Libro diario"
-     report_type="qweb-pdf"
-     name="account_gt.reporte_libro_diario"
-     file="account_gt.reporte_libro_diario"
-     paperformat="account_gt.paperformat_libro_diario"      />
+    <record id="action_libro_diario" model="ir.actions.report">
+        <field name="name">Libro diario</field>
+        <field name="model">account_gt.libro_diario.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">account_gt.reporte_libro_diario</field>
+        <field name="report_file">account_gt.reporte_libro_diario</field>
+        <field name="paperformat_id" ref="account_gt.paperformat_libro_diario"/>
+        <field name="binding_model_id" ref="model_account_gt_libro_diario_wizard"/>
+    </record>
 
-  <report id="action_libro_ventas"
-      model="account_gt.libro_ventas.wizard"
-      string="Libro de ventas"
-      report_type="qweb-pdf"
-      name="account_gt.reporte_libro_ventas"
-      file="account_gt.reporte_libro_ventas"/>
+    <record id="action_libro_ventas" model="ir.actions.report">
+        <field name="name">Libro de ventas</field>
+        <field name="model">account_gt.libro_ventas.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">account_gt.reporte_libro_ventas</field>
+        <field name="report_file">account_gt.reporte_libro_ventas</field>
+        <field name="binding_model_id" ref="model_account_gt_libro_ventas_wizard"/>
+    </record>
 
-  <report id="action_libro_bancos"
-      model="account_gt.libro_bancos.wizard"
-      string="Libro de bancos"
-      report_type="qweb-pdf"
-      name="account_gt.reporte_libro_bancos"
-      file="account_gt.reporte_libro_banos"/>
-
-
-
-  <!-- <record id="action_libro_conciliacion_bancaria"
-      model="account_gt.libro_conciliacion_bancaria.wizard"
-      string="Libro conciliacion bancaria"
-      report_type="qweb-pdf"
-      name="account_gt.reporte_libro_conciliacion_bancaria"
-      file="account_gt.reporte_libro_conciliacion_bancaria"/> -->
-
-
-    <!-- <data>
-
-
-    </data> -->
+    <record id="action_libro_bancos" model="ir.actions.report">
+        <field name="name">Libro de bancos</field>
+        <field name="model">account_gt.libro_bancos.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">account_gt.reporte_libro_bancos</field>
+        <field name="report_file">account_gt.reporte_libro_bancos</field>
+        <field name="binding_model_id" ref="model_account_gt_libro_bancos_wizard"/>
+    </record>
 </odoo>
